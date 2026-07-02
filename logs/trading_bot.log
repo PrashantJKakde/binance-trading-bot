@@ -1,0 +1,10 @@
+2026-07-02 20:02:24,992 | INFO | Placing MARKET order | BTCUSDT | BUY | 0.001
+2026-07-02 20:02:25,648 | INFO | Response: {'orderId': 18501933755, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ783220f411e7454e7f7fd4', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783002745612}
+2026-07-02 20:02:39,489 | INFO | Placing LIMIT order | BTCUSDT | SELL | 0.001 | 150000.0
+2026-07-02 20:02:40,118 | INFO | Response: {'orderId': 18501978864, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ79bd49d55dc369f4df7e99', 'price': '150000.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783002760085}
+2026-07-02 20:36:49,250 | INFO | Placing MARKET order | BTCUSDT | BUY | 0.001
+2026-07-02 20:36:49,978 | INFO | Order Success | OrderId=18507296565 | Status=NEW | ExecutedQty=0.0000
+2026-07-02 20:37:00,369 | INFO | Placing LIMIT order | BTCUSDT | SELL | 0.001 | 150000.0
+2026-07-02 20:37:00,924 | INFO | Order Success | OrderId=18507344004 | Status=NEW | ExecutedQty=0.0000
+2026-07-02 20:37:24,077 | INFO | Placing LIMIT order | BTCUSDT | SELL | 0.001 | 150000.0
+2026-07-02 20:37:24,568 | INFO | Order Success | OrderId=18507417665 | Status=NEW | ExecutedQty=0.0000
